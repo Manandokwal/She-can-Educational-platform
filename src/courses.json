@@ -1,0 +1,1328 @@
+{
+    "skills": [
+        "Data Structures & Algorithms",
+        "Web Development (Frontend)",
+        "Web Development (Backend)",
+        "Database Management",
+        "Machine Learning",
+        "Cybersecurity",
+        "Cloud Computing",
+        "Mobile Development",
+        "DevOps & CI/CD",
+        "Software Testing",
+        "System Design",
+        "Operating Systems",
+        "Computer Networks",
+        "Artificial Intelligence",
+        "Blockchain Technology"
+    ],
+    "courses": {
+        "Data Structures & Algorithms": [
+            {
+                "id": "dsa-1",
+                "title": "Introduction to Data Structures",
+                "description": "Learn fundamental data structures including arrays, linked lists, stacks, and queues",
+                "duration": "6 weeks",
+                "level": "Beginner",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800"
+            },
+            {
+                "id": "dsa-2",
+                "title": "Advanced Algorithms & Problem Solving",
+                "description": "Master sorting, searching, graph algorithms, and dynamic programming techniques",
+                "duration": "8 weeks",
+                "level": "Advanced",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?w=800"
+            }
+        ],
+        "Web Development (Frontend)": [
+            {
+                "id": "wdf-1",
+                "title": "Modern HTML, CSS & JavaScript",
+                "description": "Build responsive websites with HTML5, CSS3, and vanilla JavaScript",
+                "duration": "5 weeks",
+                "level": "Beginner",
+                "modules": 10,
+                "imageUrl": "https://images.unsplash.com/photo-1547658719-da2b51169166?w=800"
+            },
+            {
+                "id": "wdf-2",
+                "title": "React.js Fundamentals",
+                "description": "Create interactive UIs with React, hooks, state management, and component design",
+                "duration": "7 weeks",
+                "level": "Intermediate",
+                "modules": 14,
+                "imageUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800"
+            },
+            {
+                "id": "wdf-3",
+                "title": "Advanced Frontend Architecture",
+                "description": "Learn TypeScript, Next.js, performance optimization, and modern build tools",
+                "duration": "6 weeks",
+                "level": "Advanced",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=800"
+            }
+        ],
+        "Web Development (Backend)": [
+            {
+                "id": "wdb-1",
+                "title": "Node.js & Express Fundamentals",
+                "description": "Build RESTful APIs with Node.js, Express, and understand server-side programming",
+                "duration": "6 weeks",
+                "level": "Intermediate",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800"
+            },
+            {
+                "id": "wdb-2",
+                "title": "Microservices Architecture",
+                "description": "Design scalable backend systems with microservices, Docker, and Kubernetes",
+                "duration": "8 weeks",
+                "level": "Advanced",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800"
+            }
+        ],
+        "Database Management": [
+            {
+                "id": "db-1",
+                "title": "SQL Database Design",
+                "description": "Master relational databases, SQL queries, normalization, and PostgreSQL",
+                "duration": "5 weeks",
+                "level": "Beginner",
+                "modules": 10,
+                "imageUrl": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800"
+            },
+            {
+                "id": "db-2",
+                "title": "NoSQL & Modern Databases",
+                "description": "Explore MongoDB, Redis, and graph databases for modern applications",
+                "duration": "6 weeks",
+                "level": "Intermediate",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800"
+            }
+        ],
+        "Machine Learning": [
+            {
+                "id": "ml-1",
+                "title": "Introduction to Machine Learning",
+                "description": "Learn ML fundamentals, supervised/unsupervised learning, and scikit-learn",
+                "duration": "8 weeks",
+                "level": "Intermediate",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800"
+            },
+            {
+                "id": "ml-2",
+                "title": "Deep Learning with Neural Networks",
+                "description": "Build neural networks with TensorFlow and PyTorch for complex problems",
+                "duration": "10 weeks",
+                "level": "Advanced",
+                "modules": 20,
+                "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+            },
+            {
+                "id": "ml-3",
+                "title": "Natural Language Processing",
+                "description": "Process and analyze text data with transformers, BERT, and GPT models",
+                "duration": "7 weeks",
+                "level": "Advanced",
+                "modules": 14,
+                "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800"
+            }
+        ],
+        "Cybersecurity": [
+            {
+                "id": "cs-1",
+                "title": "Cybersecurity Fundamentals",
+                "description": "Understand security principles, encryption, authentication, and common vulnerabilities",
+                "duration": "6 weeks",
+                "level": "Beginner",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800"
+            },
+            {
+                "id": "cs-2",
+                "title": "Ethical Hacking & Penetration Testing",
+                "description": "Learn penetration testing, vulnerability assessment, and security auditing",
+                "duration": "8 weeks",
+                "level": "Advanced",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800"
+            }
+        ],
+        "Cloud Computing": [
+            {
+                "id": "cc-1",
+                "title": "AWS Cloud Practitioner",
+                "description": "Master AWS services including EC2, S3, Lambda, and cloud architecture basics",
+                "duration": "7 weeks",
+                "level": "Intermediate",
+                "modules": 14,
+                "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800"
+            },
+            {
+                "id": "cc-2",
+                "title": "Multi-Cloud Architecture",
+                "description": "Design solutions across AWS, Azure, and GCP with best practices",
+                "duration": "8 weeks",
+                "level": "Advanced",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1639322537228-f710d846310a?w=800"
+            }
+        ],
+        "Mobile Development": [
+            {
+                "id": "md-1",
+                "title": "React Native Mobile Apps",
+                "description": "Build cross-platform mobile apps with React Native and Expo",
+                "duration": "7 weeks",
+                "level": "Intermediate",
+                "modules": 14,
+                "imageUrl": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800"
+            },
+            {
+                "id": "md-2",
+                "title": "Native iOS Development with Swift",
+                "description": "Create iOS apps using Swift, SwiftUI, and Apple's development ecosystem",
+                "duration": "8 weeks",
+                "level": "Advanced",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1621839673705-6617adf9e890?w=800"
+            }
+        ],
+        "DevOps & CI/CD": [
+            {
+                "id": "do-1",
+                "title": "DevOps Fundamentals",
+                "description": "Learn Git, CI/CD pipelines, Jenkins, and automation principles",
+                "duration": "6 weeks",
+                "level": "Intermediate",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=800"
+            },
+            {
+                "id": "do-2",
+                "title": "Kubernetes & Container Orchestration",
+                "description": "Master Docker, Kubernetes, Helm, and cloud-native deployments",
+                "duration": "8 weeks",
+                "level": "Advanced",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800"
+            }
+        ],
+        "Software Testing": [
+            {
+                "id": "st-1",
+                "title": "Test-Driven Development",
+                "description": "Write effective unit tests, integration tests, and practice TDD methodology",
+                "duration": "5 weeks",
+                "level": "Intermediate",
+                "modules": 10,
+                "imageUrl": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800"
+            },
+            {
+                "id": "st-2",
+                "title": "Automated Testing & QA",
+                "description": "Implement end-to-end testing with Selenium, Cypress, and test automation frameworks",
+                "duration": "6 weeks",
+                "level": "Advanced",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800"
+            }
+        ],
+        "System Design": [
+            {
+                "id": "sd-1",
+                "title": "System Design Fundamentals",
+                "description": "Learn scalability, load balancing, caching, and distributed systems basics",
+                "duration": "7 weeks",
+                "level": "Intermediate",
+                "modules": 14,
+                "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800"
+            },
+            {
+                "id": "sd-2",
+                "title": "Large-Scale System Architecture",
+                "description": "Design systems like Netflix, Uber with microservices and event-driven architecture",
+                "duration": "9 weeks",
+                "level": "Advanced",
+                "modules": 18,
+                "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800"
+            }
+        ],
+        "Operating Systems": [
+            {
+                "id": "os-1",
+                "title": "Operating System Concepts",
+                "description": "Understand processes, threads, memory management, and file systems",
+                "duration": "6 weeks",
+                "level": "Intermediate",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=800"
+            },
+            {
+                "id": "os-2",
+                "title": "Linux System Administration",
+                "description": "Master Linux commands, shell scripting, and system administration tasks",
+                "duration": "7 weeks",
+                "level": "Advanced",
+                "modules": 14,
+                "imageUrl": "https://images.unsplash.com/photo-1640552435388-a54879e72b28?w=800"
+            }
+        ],
+        "Computer Networks": [
+            {
+                "id": "cn-1",
+                "title": "Networking Fundamentals",
+                "description": "Learn TCP/IP, HTTP, DNS, routing, and network protocols",
+                "duration": "6 weeks",
+                "level": "Beginner",
+                "modules": 12,
+                "imageUrl": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800"
+            },
+            {
+                "id": "cn-2",
+                "title": "Network Security & Architecture",
+                "description": "Design secure networks with firewalls, VPNs, and network monitoring",
+                "duration": "7 weeks",
+                "level": "Advanced",
+                "modules": 14,
+                "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800"
+            }
+        ],
+        "Artificial Intelligence": [
+            {
+                "id": "ai-1",
+                "title": "AI Fundamentals & Search Algorithms",
+                "description": "Explore AI concepts, search algorithms, and intelligent agents",
+                "duration": "7 weeks",
+                "level": "Intermediate",
+                "modules": 14,
+                "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+            },
+            {
+                "id": "ai-2",
+                "title": "Computer Vision & Image Processing",
+                "description": "Build image recognition systems with CNNs and OpenCV",
+                "duration": "8 weeks",
+                "level": "Advanced",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=800"
+            }
+        ],
+        "Blockchain Technology": [
+            {
+                "id": "bc-1",
+                "title": "Blockchain Basics & Cryptocurrency",
+                "description": "Understand blockchain fundamentals, Bitcoin, and cryptocurrency concepts",
+                "duration": "5 weeks",
+                "level": "Beginner",
+                "modules": 10,
+                "imageUrl": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800"
+            },
+            {
+                "id": "bc-2",
+                "title": "Smart Contract Development",
+                "description": "Build decentralized apps with Solidity, Ethereum, and Web3.js",
+                "duration": "8 weeks",
+                "level": "Advanced",
+                "modules": 16,
+                "imageUrl": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=800"
+            }
+        ]
+        ,
+        "Women Safety & Empowerment": [
+            {
+                "id": "ws-1",
+                "title": "Women Safety: Rights & Emergency Support",
+                "description": "Overview of One Stop Centres (Sakhi), Women Helpline (181), 112 ERSS, and accessing emergency services and shelters.",
+                "duration": "3 weeks",
+                "level": "Beginner",
+                "modules": 6,
+                "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800"
+            },
+            {
+                "id": "ws-2",
+                "title": "Digital Safety & Cybercrime Reporting",
+                "description": "How to report cyber harassment, stalking, and online abuse using the Cyber Crime Reporting Portal and safety best practices online.",
+                "duration": "2 weeks",
+                "level": "Beginner",
+                "modules": 4,
+                "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800"
+            },
+            {
+                "id": "we-1",
+                "title": "Economic Empowerment: Loans & Entrepreneurship",
+                "description": "Guide to schemes like Stand-Up India, Mudra Yojana, Mahila E-Haat, and practical steps to start and scale women-led businesses.",
+                "duration": "4 weeks",
+                "level": "Intermediate",
+                "modules": 8,
+                "imageUrl": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800"
+            },
+            {
+                "id": "we-2",
+                "title": "Skill Building & Community Support",
+                "description": "Introduction to Pradhan Mantri Mahila Shakti Kendra, NRLM/SHGs, STEP, and vocational opportunities for women's livelihood enhancement.",
+                "duration": "5 weeks",
+                "level": "Beginner",
+                "modules": 10,
+                "imageUrl": "https://images.unsplash.com/photo-1521702814125-0c6f3d2b8eae?w=800"
+            },
+            {
+                "id": "wh-1",
+                "title": "Health & Social Security for Women",
+                "description": "Coverage of schemes like JSY, PMMVY, Pradhan Mantri Ujjwala Yojana and nutrition programmes to support maternal and women's health.",
+                "duration": "3 weeks",
+                "level": "Beginner",
+                "modules": 6,
+                "imageUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=800"
+            },
+            {
+                "id": "we-3",
+                "title": "Education & Financial Planning for Girls",
+                "description": "Learn about Sukanya Samriddhi Yojana, scholarships (Pragati), NSIGSE and building education pathways for girls' long-term empowerment.",
+                "duration": "3 weeks",
+                "level": "Beginner",
+                "modules": 6,
+                "imageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800"
+            }
+        ]
+    },
+    "quizzes": {
+        "Data Structures & Algorithms": [
+            {
+                "id": "dsa-q1",
+                "question": "What is the time complexity of binary search in a sorted array?",
+                "options": [
+                    "O(n)",
+                    "O(log n)",
+                    "O(n log n)",
+                    "O(1)"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Binary search divides the search space in half each time, resulting in O(log n) complexity."
+            },
+            {
+                "id": "dsa-q2",
+                "question": "Which data structure uses LIFO (Last In First Out) principle?",
+                "options": [
+                    "Queue",
+                    "Stack",
+                    "Array",
+                    "Linked List"
+                ],
+                "correctAnswer": 1,
+                "explanation": "A stack follows the LIFO principle where the last element added is the first to be removed."
+            },
+            {
+                "id": "dsa-q3",
+                "question": "What is the worst-case time complexity of QuickSort?",
+                "options": [
+                    "O(n)",
+                    "O(n log n)",
+                    "O(n²)",
+                    "O(log n)"
+                ],
+                "correctAnswer": 2,
+                "explanation": "QuickSort has O(n²) worst-case complexity when the pivot selection is poor."
+            },
+            {
+                "id": "dsa-q4",
+                "question": "Which algorithm is used to find the shortest path in a weighted graph?",
+                "options": [
+                    "BFS",
+                    "DFS",
+                    "Dijkstra's Algorithm",
+                    "Merge Sort"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Dijkstra's algorithm finds the shortest path in weighted graphs with non-negative edges."
+            },
+            {
+                "id": "dsa-q5",
+                "question": "What is a hash collision?",
+                "options": [
+                    "When two keys hash to the same index",
+                    "When hash function fails",
+                    "When hash table is full",
+                    "When key is not found"
+                ],
+                "correctAnswer": 0,
+                "explanation": "A hash collision occurs when two different keys produce the same hash value."
+            }
+        ],
+        "Web Development (Frontend)": [
+            {
+                "id": "wdf-q1",
+                "question": "What does CSS stand for?",
+                "options": [
+                    "Computer Style Sheets",
+                    "Cascading Style Sheets",
+                    "Creative Style System",
+                    "Colorful Style Sheets"
+                ],
+                "correctAnswer": 1,
+                "explanation": "CSS stands for Cascading Style Sheets, used for styling web pages."
+            },
+            {
+                "id": "wdf-q2",
+                "question": "Which React hook is used for side effects?",
+                "options": [
+                    "useState",
+                    "useEffect",
+                    "useContext",
+                    "useReducer"
+                ],
+                "correctAnswer": 1,
+                "explanation": "useEffect is used to perform side effects in functional components."
+            },
+            {
+                "id": "wdf-q3",
+                "question": "What is the Virtual DOM in React?",
+                "options": [
+                    "A copy of the real DOM",
+                    "A JavaScript object representation of the DOM",
+                    "A browser API",
+                    "A CSS framework"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Virtual DOM is a lightweight JavaScript representation of the actual DOM for efficient updates."
+            },
+            {
+                "id": "wdf-q4",
+                "question": "Which CSS property is used for flexbox layout?",
+                "options": [
+                    "display: flex",
+                    "layout: flex",
+                    "flex: true",
+                    "position: flex"
+                ],
+                "correctAnswer": 0,
+                "explanation": "display: flex enables flexbox layout on an element."
+            },
+            {
+                "id": "wdf-q5",
+                "question": "What is the purpose of semantic HTML?",
+                "options": [
+                    "Faster loading",
+                    "Better SEO and accessibility",
+                    "Smaller file size",
+                    "Browser compatibility"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Semantic HTML improves SEO, accessibility, and code readability."
+            }
+        ],
+        "Web Development (Backend)": [
+            {
+                "id": "wdb-q1",
+                "question": "What does REST stand for in RESTful APIs?",
+                "options": [
+                    "Representational State Transfer",
+                    "Remote State Transfer",
+                    "Relational State Transfer",
+                    "Responsive State Transfer"
+                ],
+                "correctAnswer": 0,
+                "explanation": "REST stands for Representational State Transfer, an architectural style for web services."
+            },
+            {
+                "id": "wdb-q2",
+                "question": "Which HTTP method is used to update a resource?",
+                "options": [
+                    "GET",
+                    "POST",
+                    "PUT",
+                    "DELETE"
+                ],
+                "correctAnswer": 2,
+                "explanation": "PUT is typically used to update an existing resource."
+            },
+            {
+                "id": "wdb-q3",
+                "question": "What is middleware in Express.js?",
+                "options": [
+                    "Database connector",
+                    "Functions that execute during request-response cycle",
+                    "Template engine",
+                    "Routing system"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Middleware functions have access to request and response objects and can modify them."
+            },
+            {
+                "id": "wdb-q4",
+                "question": "What is the purpose of JWT (JSON Web Token)?",
+                "options": [
+                    "Data encryption",
+                    "Authentication and authorization",
+                    "Database queries",
+                    "File uploads"
+                ],
+                "correctAnswer": 1,
+                "explanation": "JWT is used for securely transmitting information for authentication and authorization."
+            },
+            {
+                "id": "wdb-q5",
+                "question": "What is CORS in web development?",
+                "options": [
+                    "Cross-Origin Resource Sharing",
+                    "Central Origin Request System",
+                    "Client Origin Response Service",
+                    "Cross-Object Resource System"
+                ],
+                "correctAnswer": 0,
+                "explanation": "CORS is a mechanism that allows restricted resources to be requested from another domain."
+            }
+        ],
+        "Database Management": [
+            {
+                "id": "db-q1",
+                "question": "What does ACID stand for in database transactions?",
+                "options": [
+                    "Atomicity, Consistency, Isolation, Durability",
+                    "Access, Control, Integration, Data",
+                    "Automatic, Consistent, Isolated, Durable",
+                    "Advanced, Complete, Integrated, Database"
+                ],
+                "correctAnswer": 0,
+                "explanation": "ACID properties ensure reliable database transactions."
+            },
+            {
+                "id": "db-q2",
+                "question": "What is a primary key in a database?",
+                "options": [
+                    "The first column",
+                    "A unique identifier for each record",
+                    "The most important data",
+                    "A foreign key reference"
+                ],
+                "correctAnswer": 1,
+                "explanation": "A primary key uniquely identifies each record in a table."
+            },
+            {
+                "id": "db-q3",
+                "question": "Which SQL command is used to retrieve data?",
+                "options": [
+                    "GET",
+                    "FETCH",
+                    "SELECT",
+                    "RETRIEVE"
+                ],
+                "correctAnswer": 2,
+                "explanation": "SELECT is the SQL command used to query and retrieve data from tables."
+            },
+            {
+                "id": "db-q4",
+                "question": "What is database normalization?",
+                "options": [
+                    "Making data normal",
+                    "Organizing data to reduce redundancy",
+                    "Increasing database speed",
+                    "Creating backups"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Normalization organizes data to minimize redundancy and dependency."
+            },
+            {
+                "id": "db-q5",
+                "question": "What type of database is MongoDB?",
+                "options": [
+                    "Relational",
+                    "NoSQL Document",
+                    "Graph",
+                    "Key-Value"
+                ],
+                "correctAnswer": 1,
+                "explanation": "MongoDB is a NoSQL document-oriented database that stores data in JSON-like documents."
+            }
+        ],
+        "Machine Learning": [
+            {
+                "id": "ml-q1",
+                "question": "What is supervised learning?",
+                "options": [
+                    "Learning without labels",
+                    "Learning with labeled training data",
+                    "Learning by trial and error",
+                    "Learning from rewards"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Supervised learning uses labeled data to train models to predict outcomes."
+            },
+            {
+                "id": "ml-q2",
+                "question": "Which algorithm is commonly used for classification?",
+                "options": [
+                    "Linear Regression",
+                    "K-Means",
+                    "Decision Trees",
+                    "PCA"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Decision Trees are popular classification algorithms that split data based on features."
+            },
+            {
+                "id": "ml-q3",
+                "question": "What is overfitting in machine learning?",
+                "options": [
+                    "Model performs poorly on all data",
+                    "Model memorizes training data but fails on new data",
+                    "Model is too simple",
+                    "Model trains too slowly"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Overfitting occurs when a model learns training data too well, including noise."
+            },
+            {
+                "id": "ml-q4",
+                "question": "What is the purpose of a validation set?",
+                "options": [
+                    "Final testing",
+                    "Tuning hyperparameters",
+                    "Training the model",
+                    "Data cleaning"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Validation sets are used to tune model hyperparameters and prevent overfitting."
+            },
+            {
+                "id": "ml-q5",
+                "question": "What is a neural network activation function?",
+                "options": [
+                    "Data preprocessing",
+                    "Function that introduces non-linearity",
+                    "Loss calculation",
+                    "Weight initialization"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Activation functions introduce non-linearity, allowing networks to learn complex patterns."
+            }
+        ],
+        "Cybersecurity": [
+            {
+                "id": "cs-q1",
+                "question": "What is encryption?",
+                "options": [
+                    "Deleting data",
+                    "Converting data into unreadable format",
+                    "Compressing files",
+                    "Backing up data"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Encryption converts data into a coded format to prevent unauthorized access."
+            },
+            {
+                "id": "cs-q2",
+                "question": "What does HTTPS provide?",
+                "options": [
+                    "Faster loading",
+                    "Secure encrypted communication",
+                    "Better SEO only",
+                    "Caching"
+                ],
+                "correctAnswer": 1,
+                "explanation": "HTTPS provides encrypted communication between client and server using SSL/TLS."
+            },
+            {
+                "id": "cs-q3",
+                "question": "What is a SQL injection attack?",
+                "options": [
+                    "Database backup",
+                    "Malicious SQL code inserted into input fields",
+                    "Database optimization",
+                    "SQL query error"
+                ],
+                "correctAnswer": 1,
+                "explanation": "SQL injection is an attack where malicious SQL code is inserted to manipulate databases."
+            },
+            {
+                "id": "cs-q4",
+                "question": "What is two-factor authentication (2FA)?",
+                "options": [
+                    "Two passwords",
+                    "Additional security layer beyond password",
+                    "Two users",
+                    "Dual encryption"
+                ],
+                "correctAnswer": 1,
+                "explanation": "2FA requires two different forms of verification for enhanced security."
+            },
+            {
+                "id": "cs-q5",
+                "question": "What is a firewall?",
+                "options": [
+                    "Antivirus software",
+                    "Network security system that monitors traffic",
+                    "Password manager",
+                    "Backup system"
+                ],
+                "correctAnswer": 1,
+                "explanation": "A firewall monitors and controls incoming and outgoing network traffic based on security rules."
+            }
+        ],
+        "Cloud Computing": [
+            {
+                "id": "cc-q1",
+                "question": "What does IaaS stand for?",
+                "options": [
+                    "Internet as a Service",
+                    "Infrastructure as a Service",
+                    "Integration as a Service",
+                    "Information as a Service"
+                ],
+                "correctAnswer": 1,
+                "explanation": "IaaS provides virtualized computing resources over the internet."
+            },
+            {
+                "id": "cc-q2",
+                "question": "Which AWS service is used for object storage?",
+                "options": [
+                    "EC2",
+                    "S3",
+                    "Lambda",
+                    "RDS"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Amazon S3 (Simple Storage Service) is used for object storage."
+            },
+            {
+                "id": "cc-q3",
+                "question": "What is serverless computing?",
+                "options": [
+                    "Computing without servers",
+                    "Cloud provider manages server infrastructure",
+                    "Local computing",
+                    "Peer-to-peer computing"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Serverless means the cloud provider manages infrastructure while you focus on code."
+            },
+            {
+                "id": "cc-q4",
+                "question": "What is auto-scaling in cloud computing?",
+                "options": [
+                    "Automatic backups",
+                    "Automatically adjusting resources based on demand",
+                    "Automatic updates",
+                    "Automatic security"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Auto-scaling automatically adjusts computing resources based on application demand."
+            },
+            {
+                "id": "cc-q5",
+                "question": "What is a VPC in AWS?",
+                "options": [
+                    "Virtual Private Cloud",
+                    "Very Powerful Computer",
+                    "Virtual Public Connection",
+                    "Verified Private Certificate"
+                ],
+                "correctAnswer": 0,
+                "explanation": "VPC is a virtual network dedicated to your AWS account."
+            }
+        ],
+        "Mobile Development": [
+            {
+                "id": "md-q1",
+                "question": "What is React Native?",
+                "options": [
+                    "Native iOS framework",
+                    "Cross-platform mobile framework",
+                    "Android-only framework",
+                    "Web framework"
+                ],
+                "correctAnswer": 1,
+                "explanation": "React Native allows building mobile apps for both iOS and Android using JavaScript."
+            },
+            {
+                "id": "md-q2",
+                "question": "What language is used for iOS development?",
+                "options": [
+                    "Java",
+                    "Kotlin",
+                    "Swift",
+                    "C#"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Swift is Apple's modern programming language for iOS development."
+            },
+            {
+                "id": "md-q3",
+                "question": "What is the purpose of AsyncStorage in React Native?",
+                "options": [
+                    "Network requests",
+                    "Local data persistence",
+                    "Image caching",
+                    "State management"
+                ],
+                "correctAnswer": 1,
+                "explanation": "AsyncStorage provides simple, asynchronous, persistent key-value storage."
+            },
+            {
+                "id": "md-q4",
+                "question": "What is a mobile app lifecycle?",
+                "options": [
+                    "App development process",
+                    "States an app goes through from launch to termination",
+                    "App update cycle",
+                    "User journey"
+                ],
+                "correctAnswer": 1,
+                "explanation": "App lifecycle refers to states like active, background, suspended, and terminated."
+            },
+            {
+                "id": "md-q5",
+                "question": "What is the difference between native and hybrid apps?",
+                "options": [
+                    "No difference",
+                    "Native is platform-specific, hybrid uses web technologies",
+                    "Hybrid is faster",
+                    "Native uses JavaScript"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Native apps are built for specific platforms, while hybrid apps use web technologies wrapped in native containers."
+            }
+        ],
+        "DevOps & CI/CD": [
+            {
+                "id": "do-q1",
+                "question": "What does CI/CD stand for?",
+                "options": [
+                    "Continuous Integration/Continuous Deployment",
+                    "Central Integration/Central Development",
+                    "Code Integration/Code Deployment",
+                    "Continuous Improvement/Continuous Development"
+                ],
+                "correctAnswer": 0,
+                "explanation": "CI/CD automates the integration and deployment of code changes."
+            },
+            {
+                "id": "do-q2",
+                "question": "What is Docker?",
+                "options": [
+                    "Version control system",
+                    "Containerization platform",
+                    "Cloud provider",
+                    "Programming language"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Docker is a platform for developing, shipping, and running applications in containers."
+            },
+            {
+                "id": "do-q3",
+                "question": "What is the purpose of Kubernetes?",
+                "options": [
+                    "Code compilation",
+                    "Container orchestration",
+                    "Database management",
+                    "Web hosting"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Kubernetes orchestrates and manages containerized applications at scale."
+            },
+            {
+                "id": "do-q4",
+                "question": "What is Infrastructure as Code (IaC)?",
+                "options": [
+                    "Writing application code",
+                    "Managing infrastructure through code",
+                    "Cloud computing",
+                    "Database scripting"
+                ],
+                "correctAnswer": 1,
+                "explanation": "IaC manages and provisions infrastructure through machine-readable definition files."
+            },
+            {
+                "id": "do-q5",
+                "question": "What is a pipeline in CI/CD?",
+                "options": [
+                    "Data flow",
+                    "Automated workflow for building, testing, and deploying",
+                    "Network connection",
+                    "Code repository"
+                ],
+                "correctAnswer": 1,
+                "explanation": "A CI/CD pipeline automates the software delivery process from code to production."
+            }
+        ],
+        "Software Testing": [
+            {
+                "id": "st-q1",
+                "question": "What is unit testing?",
+                "options": [
+                    "Testing entire application",
+                    "Testing individual components in isolation",
+                    "Testing user interface",
+                    "Testing performance"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Unit testing verifies that individual units of code work correctly in isolation."
+            },
+            {
+                "id": "st-q2",
+                "question": "What is TDD (Test-Driven Development)?",
+                "options": [
+                    "Testing after coding",
+                    "Writing tests before code",
+                    "Testing in production",
+                    "Automated testing only"
+                ],
+                "correctAnswer": 1,
+                "explanation": "TDD involves writing tests first, then writing code to make tests pass."
+            },
+            {
+                "id": "st-q3",
+                "question": "What is integration testing?",
+                "options": [
+                    "Testing individual functions",
+                    "Testing how components work together",
+                    "Testing user interface",
+                    "Testing security"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Integration testing verifies that different modules work correctly together."
+            },
+            {
+                "id": "st-q4",
+                "question": "What is a mock in testing?",
+                "options": [
+                    "Real database",
+                    "Simulated object that mimics real behavior",
+                    "Test environment",
+                    "Error message"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Mocks are simulated objects used to test interactions without real dependencies."
+            },
+            {
+                "id": "st-q5",
+                "question": "What is code coverage?",
+                "options": [
+                    "Number of tests",
+                    "Percentage of code executed by tests",
+                    "Test execution time",
+                    "Number of bugs found"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Code coverage measures the percentage of code executed during testing."
+            }
+        ],
+        "System Design": [
+            {
+                "id": "sd-q1",
+                "question": "What is horizontal scaling?",
+                "options": [
+                    "Adding more power to existing server",
+                    "Adding more servers",
+                    "Upgrading database",
+                    "Increasing bandwidth"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Horizontal scaling adds more machines to distribute load."
+            },
+            {
+                "id": "sd-q2",
+                "question": "What is a load balancer?",
+                "options": [
+                    "Database optimizer",
+                    "Distributes traffic across multiple servers",
+                    "Cache system",
+                    "Security firewall"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Load balancers distribute incoming network traffic across multiple servers."
+            },
+            {
+                "id": "sd-q3",
+                "question": "What is caching?",
+                "options": [
+                    "Deleting old data",
+                    "Storing frequently accessed data in fast storage",
+                    "Backing up data",
+                    "Encrypting data"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Caching stores data in fast-access storage to improve performance."
+            },
+            {
+                "id": "sd-q4",
+                "question": "What is a microservices architecture?",
+                "options": [
+                    "Small applications",
+                    "Application built as independent, loosely coupled services",
+                    "Monolithic application",
+                    "Single database system"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Microservices architecture structures an application as a collection of independent services."
+            },
+            {
+                "id": "sd-q5",
+                "question": "What is CAP theorem?",
+                "options": [
+                    "Caching, API, Performance",
+                    "Consistency, Availability, Partition tolerance",
+                    "Cloud, Application, Platform",
+                    "Code, Architecture, Production"
+                ],
+                "correctAnswer": 1,
+                "explanation": "CAP theorem states a distributed system can only guarantee two of three: Consistency, Availability, Partition tolerance."
+            }
+        ],
+        "Operating Systems": [
+            {
+                "id": "os-q1",
+                "question": "What is a process in an operating system?",
+                "options": [
+                    "A file",
+                    "A program in execution",
+                    "A folder",
+                    "A command"
+                ],
+                "correctAnswer": 1,
+                "explanation": "A process is an instance of a program that is being executed."
+            },
+            {
+                "id": "os-q2",
+                "question": "What is virtual memory?",
+                "options": [
+                    "RAM only",
+                    "Technique using disk space as extended RAM",
+                    "Cache memory",
+                    "ROM"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Virtual memory uses disk space to extend available RAM for processes."
+            },
+            {
+                "id": "os-q3",
+                "question": "What is a deadlock?",
+                "options": [
+                    "System crash",
+                    "Processes waiting indefinitely for resources",
+                    "Slow performance",
+                    "Memory leak"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Deadlock occurs when processes are blocked waiting for resources held by each other."
+            },
+            {
+                "id": "os-q4",
+                "question": "What is the kernel in an OS?",
+                "options": [
+                    "User interface",
+                    "Core component managing system resources",
+                    "Application software",
+                    "File system"
+                ],
+                "correctAnswer": 1,
+                "explanation": "The kernel is the core part of an OS that manages hardware and system resources."
+            },
+            {
+                "id": "os-q5",
+                "question": "What is multithreading?",
+                "options": [
+                    "Multiple programs",
+                    "Multiple threads executing within a single process",
+                    "Multiple users",
+                    "Multiple computers"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Multithreading allows multiple threads to exist within a single process for concurrent execution."
+            }
+        ],
+        "Computer Networks": [
+            {
+                "id": "cn-q1",
+                "question": "What does IP stand for?",
+                "options": [
+                    "Internet Protocol",
+                    "Internal Process",
+                    "Information Package",
+                    "Integrated Platform"
+                ],
+                "correctAnswer": 0,
+                "explanation": "IP (Internet Protocol) is the principal protocol for routing data across networks."
+            },
+            {
+                "id": "cn-q2",
+                "question": "What is the purpose of DNS?",
+                "options": [
+                    "Data encryption",
+                    "Translating domain names to IP addresses",
+                    "Network security",
+                    "File transfer"
+                ],
+                "correctAnswer": 1,
+                "explanation": "DNS (Domain Name System) translates human-readable domain names to IP addresses."
+            },
+            {
+                "id": "cn-q3",
+                "question": "What layer does HTTP operate on in the OSI model?",
+                "options": [
+                    "Physical",
+                    "Network",
+                    "Transport",
+                    "Application"
+                ],
+                "correctAnswer": 3,
+                "explanation": "HTTP operates at the Application layer (Layer 7) of the OSI model."
+            },
+            {
+                "id": "cn-q4",
+                "question": "What is the difference between TCP and UDP?",
+                "options": [
+                    "No difference",
+                    "TCP is reliable, UDP is faster but unreliable",
+                    "UDP is more secure",
+                    "TCP is wireless only"
+                ],
+                "correctAnswer": 1,
+                "explanation": "TCP provides reliable, ordered delivery while UDP is faster but doesn't guarantee delivery."
+            },
+            {
+                "id": "cn-q5",
+                "question": "What is a subnet mask?",
+                "options": [
+                    "Security feature",
+                    "Divides IP address into network and host portions",
+                    "Encryption key",
+                    "Router setting"
+                ],
+                "correctAnswer": 1,
+                "explanation": "A subnet mask separates the network portion from the host portion of an IP address."
+            }
+        ],
+        "Artificial Intelligence": [
+            {
+                "id": "ai-q1",
+                "question": "What is the Turing Test?",
+                "options": [
+                    "Programming test",
+                    "Test of machine's ability to exhibit human-like intelligence",
+                    "Hardware test",
+                    "Security test"
+                ],
+                "correctAnswer": 1,
+                "explanation": "The Turing Test evaluates a machine's ability to exhibit intelligent behavior indistinguishable from humans."
+            },
+            {
+                "id": "ai-q2",
+                "question": "What is a neural network?",
+                "options": [
+                    "Computer network",
+                    "Computing system inspired by biological neural networks",
+                    "Internet connection",
+                    "Database system"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Neural networks are computing systems inspired by biological brains for pattern recognition."
+            },
+            {
+                "id": "ai-q3",
+                "question": "What is reinforcement learning?",
+                "options": [
+                    "Supervised learning",
+                    "Learning through rewards and penalties",
+                    "Unsupervised learning",
+                    "Transfer learning"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Reinforcement learning trains agents through rewards and penalties for actions."
+            },
+            {
+                "id": "ai-q4",
+                "question": "What is computer vision?",
+                "options": [
+                    "Monitor display",
+                    "AI field enabling computers to interpret visual information",
+                    "Graphics design",
+                    "Video editing"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Computer vision enables computers to derive meaningful information from visual inputs."
+            },
+            {
+                "id": "ai-q5",
+                "question": "What is NLP in AI?",
+                "options": [
+                    "Network Layer Protocol",
+                    "Natural Language Processing",
+                    "New Learning Process",
+                    "Neural Link Platform"
+                ],
+                "correctAnswer": 1,
+                "explanation": "NLP (Natural Language Processing) enables computers to understand and process human language."
+            }
+        ],
+        "Blockchain Technology": [
+            {
+                "id": "bc-q1",
+                "question": "What is a blockchain?",
+                "options": [
+                    "Database",
+                    "Distributed ledger of transactions in blocks",
+                    "Cryptocurrency",
+                    "Encryption method"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Blockchain is a distributed ledger that records transactions in chronologically linked blocks."
+            },
+            {
+                "id": "bc-q2",
+                "question": "What is a smart contract?",
+                "options": [
+                    "Legal document",
+                    "Self-executing contract with terms in code",
+                    "Business agreement",
+                    "Insurance policy"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Smart contracts are self-executing programs that automatically enforce agreement terms."
+            },
+            {
+                "id": "bc-q3",
+                "question": "What is cryptocurrency mining?",
+                "options": [
+                    "Digging for coins",
+                    "Process of validating transactions and adding blocks",
+                    "Buying cryptocurrency",
+                    "Trading coins"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Mining validates transactions and adds new blocks to the blockchain through computational work."
+            },
+            {
+                "id": "bc-q4",
+                "question": "What is decentralization in blockchain?",
+                "options": [
+                    "Central server",
+                    "No single point of control, distributed across network",
+                    "Cloud storage",
+                    "Database replication"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Decentralization means no single entity controls the network; it's distributed across nodes."
+            },
+            {
+                "id": "bc-q5",
+                "question": "What is Ethereum?",
+                "options": [
+                    "Bitcoin wallet",
+                    "Blockchain platform for smart contracts and dApps",
+                    "Mining software",
+                    "Cryptocurrency exchange"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Ethereum is a blockchain platform that enables smart contracts and decentralized applications."
+            }
+        ]
+    }
+}

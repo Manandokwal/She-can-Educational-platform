@@ -1,0 +1,58 @@
+@startuml
+
+title Women Empowerment Platform - Class Diagram
+
+class User {
+  +userId
+  +name
+  +email
+  +skills[]
+  +location
+  +progress
+  +getRecommendations()
+  +triggerSafetyAlert()
+}
+
+class Mentor {
+  +mentorId
+  +name
+  +expertise[]
+  +rating
+  +matchWithUser()
+}
+
+class Course {
+  +courseId
+  +title
+  +category
+  +difficulty
+  +getCourseContent()
+}
+
+class SafetyModule {
+  +alertId
+  +detectThreat(audio, text)
+  +sendLocation()
+}
+
+class CareerAI {
+  +predictCareerPath()
+  +analyzeSkills()
+}
+
+class Admin {
+  +adminId
+  +manageUsers()
+  +manageMentors()
+  +manageCourses()
+}
+
+User --> Mentor : requests guidance
+User --> Course : enrolls in
+User --> SafetyModule : uses
+User --> CareerAI : gets prediction
+Admin --> User : manages
+Admin --> Mentor : manages
+Admin --> Course : manages
+
+@enduml

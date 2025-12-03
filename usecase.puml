@@ -1,0 +1,27 @@
+@startuml
+
+title Women Empowerment Platform - Use Case Diagram
+
+actor "User" as U
+actor "Mentor" as M
+actor "Admin" as A
+
+rectangle "Women Empowerment Platform" {
+
+  U --> (Register / Login)
+  U --> (View Skill Recommendations)
+  U --> (Take Courses)
+  U --> (Get Career Predictions)
+  U --> (Find Mentors)
+  U --> (Use Safety Alert System)
+  U --> (View Dashboard)
+
+  M --> (Mentor Users)
+  M --> (Provide Guidance)
+
+  A --> (Manage Users)
+  A --> (Manage Mentors)
+  A --> (Manage Courses)
+}
+
+@enduml

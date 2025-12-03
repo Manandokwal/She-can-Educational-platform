@@ -1,0 +1,19 @@
+@startuml
+
+title Safety Alert Activity Flow
+
+start
+
+:User feels unsafe;
+:AI starts monitoring audio/text;
+if (Threat detected?) then (yes)
+  :Trigger Alert;
+  :Send live location;
+  :Notify emergency contacts;
+else (no)
+  :Continue monitoring;
+endif
+
+stop
+
+@enduml

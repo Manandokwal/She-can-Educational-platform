@@ -1,0 +1,135 @@
+{
+    "info": {
+        "name": "Airia API Testing",
+        "description": "Collection to test Airia API pipeline",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Test Airia Pipeline - Simple",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "X-API-KEY",
+                        "value": "ak-ODkwNDIyMjEzfDE3NjQ3NTIwMTM5OTd8dGktUkZOVklFUmxka2hoWTJzZ1ZHVnVZVzUwSURFM3wxfDQ1NzM1NDU4NyAg",
+                        "type": "text"
+                    },
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"userInput\": \"Hello, how are you?\",\n  \"asyncOutput\": false\n}"
+                },
+                "url": {
+                    "raw": "https://prodaus.api.airia.ai/v2/PipelineExecution/03a7c176-cadb-455d-906a-22bf897d0b86",
+                    "protocol": "https",
+                    "host": [
+                        "prodaus",
+                        "api",
+                        "airia",
+                        "ai"
+                    ],
+                    "path": [
+                        "v2",
+                        "PipelineExecution",
+                        "03a7c176-cadb-455d-906a-22bf897d0b86"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Test Airia Pipeline - With Context",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "X-API-KEY",
+                        "value": "ak-ODkwNDIyMjEzfDE3NjQ3NTIwMTM5OTd8dGktUkZOVklFUmxka2hoWTJzZ1ZHVnVZVzUwSURFM3wxfDQ1NzM1NDU4NyAg",
+                        "type": "text"
+                    },
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"userInput\": \"Hello, how are you?\",\n  \"asyncOutput\": false,\n  \"context\": {\n    \"previousMessages\": [],\n    \"metadata\": {\n      \"source\": \"postman_test\"\n    }\n  }\n}"
+                },
+                "url": {
+                    "raw": "https://prodaus.api.airia.ai/v2/PipelineExecution/03a7c176-cadb-455d-906a-22bf897d0b86",
+                    "protocol": "https",
+                    "host": [
+                        "prodaus",
+                        "api",
+                        "airia",
+                        "ai"
+                    ],
+                    "path": [
+                        "v2",
+                        "PipelineExecution",
+                        "03a7c176-cadb-455d-906a-22bf897d0b86"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Test Flask Backend",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"userInput\": \"Hello, how are you?\"\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:5000/api/chat",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5000",
+                    "path": [
+                        "api",
+                        "chat"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Health Check",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:5000/api/health",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5000",
+                    "path": [
+                        "api",
+                        "health"
+                    ]
+                }
+            },
+            "response": []
+        }
+    ]
+}

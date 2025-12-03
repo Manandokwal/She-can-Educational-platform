@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airia API Tester</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .result {
+            margin-top: 15px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #4CAF50;
+            border-radius: 3px;
+            white-space: pre-wrap;
+            font-family: monospace;
+            font-size: 12px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .error {
+            border-left-color: #f44336;
+            background: #ffebee;
+        }
+        .loading {
+            color: #666;
+            font-style: italic;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Airia API Tester</h1>
+        
+        <div class="test-section">
+            <h3>Test Message</h3>
+            <input type="text" id="testMessage" value="Hello, how are you?" placeholder="Enter test message">
+        </div>
+
+        <div class="test-section">
+            <h3>Test 1: Direct Airia API (Simple)</h3>
+            <button onclick="testAiriaSimple()">Test Direct API</button>
+            <div id="result1" class="result" style="display:none;"></div>
+        </div>
+
+        <div class="test-section">
+            <h3>Test 2: Through Flask Backend</h3>
+            <button onclick="testFlaskBackend()">Test Flask Backend</button>
+            <div id="result2" class="result" style="display:none;"></div>
+        </div>
+
+        <div class="test-section">
+            <h3>Test 3: Flask Health Check</h3>
+            <button onclick="testHealth()">Test Health</button>
+            <div id="result3" class="result" style="display:none;"></div>
+        </div>
+    </div>
+
+    <script>
+        const AIRIA_URL = 'https://prodaus.api.airia.ai/v2/PipelineExecution/03a7c176-cadb-455d-906a-22bf897d0b86';
+        const AIRIA_API_KEY = 'ak-ODkwNDIyMjEzfDE3NjQ3NTIwMTM5OTd8dGktUkZOVklFUmxka2hoWTJzZ1ZHVnVZVzUwSURFM3wxfDQ1NzM1NDU4NyAg';
+        const FLASK_URL = 'http://localhost:5000/api/chat';
+        const HEALTH_URL = 'http://localhost:5000/api/health';
+
+        function showResult(elementId, message, isError = false) {
+            const element = document.getElementById(elementId);
+            element.style.display = 'block';
+            element.className = isError ? 'result error' : 'result';
+            element.textContent = message;
+        }
+
+        function showLoading(elementId) {
+            const element = document.getElementById(elementId);
+            element.style.display = 'block';
+            element.className = 'result loading';
+            element.textContent = 'Loading...';
+        }
+
+        async function testAiriaSimple() {
+            const userInput = document.getElementById('testMessage').value;
+            showLoading('result1');
+            
+            try {
+                const response = await fetch(AIRIA_URL, {
+                    method: 'POST',
+                    headers: {
+                        'X-API-KEY': AIRIA_API_KEY,
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        userInput: userInput,
+                        asyncOutput: false
+                    })
+                });
+
+                const data = await response.json();
+                
+                const result = `Status: ${response.status} ${response.statusText}\n\n` +
+                              `Response:\n${JSON.stringify(data, null, 2)}`;
+                
+                showResult('result1', result, !response.ok);
+            } catch (error) {
+                showResult('result1', `Error: ${error.message}`, true);
+            }
+        }
+
+        async function testFlaskBackend() {
+            const userInput = document.getElementById('testMessage').value;
+            showLoading('result2');
+            
+            try {
+                const response = await fetch(FLASK_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        userInput: userInput
+                    })
+                });
+
+                const data = await response.json();
+                
+                const result = `Status: ${response.status} ${response.statusText}\n\n` +
+                              `Response:\n${JSON.stringify(data, null, 2)}`;
+                
+                showResult('result2', result, !response.ok);
+            } catch (error) {
+                showResult('result2', `Error: ${error.message}`, true);
+            }
+        }
+
+        async function testHealth() {
+            showLoading('result3');
+            
+            try {
+                const response = await fetch(HEALTH_URL);
+                const data = await response.json();
+                
+                const result = `Status: ${response.status} ${response.statusText}\n\n` +
+                              `Response:\n${JSON.stringify(data, null, 2)}`;
+                
+                showResult('result3', result, !response.ok);
+            } catch (error) {
+                showResult('result3', `Error: ${error.message}\n\nMake sure Flask server is running on port 5000!`, true);
+            }
+        }
+    </script>
+</body>
+</html>
